@@ -1,0 +1,10 @@
+body { background-color: rgb(18, 221, 221); }
+p{
+    color: rgb(227, 236, 233);
+    font-size: large;
+    font-style:normal;
+}
+img{
+    height: 400px;
+    width: 500px;
+}

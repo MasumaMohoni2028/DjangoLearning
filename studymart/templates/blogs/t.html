@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Teacher</title>
+  <meta name="description" content="Short description of the page" />
+  <link rel="stylesheet" href="{% static 'css/t.css' %}">
+  <!-- <link rel="stylesheet" href="styles.css"> -->
+</head>
+<body>
+
+  <main>
+    <h1>{{thr}}</h1>
+    {% if thr %}
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>TID</th>
+            <th>TNAME</th>
+            <th>TEMAIL</th>
+        </tr>
+        {% for th in thr %}
+        <tr>
+            <td>{{th.id}}</td>
+            <td>{{th.tid}}</td>
+            <td>{{th.tname}}</td>
+            <td>{{th.temail}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+    <h2>Empty</h2>
+    {% endif %}
+  </main>
+
+  <!-- <script defer src="app.js"></script> -->
+</body>
+</html>
